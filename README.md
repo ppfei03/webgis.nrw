@@ -78,3 +78,10 @@ WebGIS für Schulen
 # Todo (nach Hackathon)
 
 * Duale Map für Vergleiche
+
+## Netlify build repair
+
+Use Node.js 24 and Yarn Classic 1.22.22. Use yarn.lock as the only lockfile.
+Run yarn install --frozen-lockfile --ignore-scripts and then yarn prod.
+Netlify reads netlify.toml from the repository root and publishes dist.
+The browser still needs WebGL and access to the configured Mapbox style.

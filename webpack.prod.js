@@ -1,9 +1,10 @@
+const webpack = require('webpack');
 const merge = require('webpack-merge');
 const common = require('./webpack.common.js');
-const CompressionPlugin = require('compression-webpack-plugin');
-const BrotliPlugin = require('brotli-webpack-plugin');
-const UglifyJsPlugin = require('uglifyjs-webpack-plugin');
 
+// Avoid the legacy UglifyJS pass on the large embedded GeoJSON datasets.
 module.exports = merge(common, {
-  plugins: [new CompressionPlugin(), new BrotliPlugin(), new UglifyJsPlugin()]
+  plugins: [new webpack.DefinePlugin({
+    'process.env.NODE_ENV': JSON.stringify('production')
+  })]
 });
