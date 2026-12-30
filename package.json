@@ -26,7 +26,6 @@
     "mapbox-gl": "^0.44.0",
     "mapbox-gl-compare": "^0.1.0",
     "merge-images": "^1.1.0",
-    "node-sass": "^4.5.3",
     "popper.js": "^1.12.3",
     "progressbar.js": "^1.0.1",
     "sass-loader": "^6.0.6",
@@ -43,6 +42,7 @@
     "prettier": "^1.8.1",
     "uglifyjs-webpack-plugin": "^1.1.8",
     "webpack-merge": "^4.1.1"
+    "sass": "^1.0.0"    
   },
   "scripts": {
     "dev": "webpack --watch --config webpack.dev.js",
